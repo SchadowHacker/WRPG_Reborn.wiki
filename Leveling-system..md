@@ -1,0 +1,1 @@
+After joining the world you can start creating your Character by pressing "\" ( If not changed. ).
